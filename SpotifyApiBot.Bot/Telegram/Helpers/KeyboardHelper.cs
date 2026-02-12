@@ -37,14 +37,26 @@ namespace SpotifyApiBot.Bot.Telegram.Helpers
 			{
 				keyboard.AddNewRow("Переглянути чергу");
 				keyboard.AddNewRow([
-						new("⏮️"),
-						new("⏯️"),
-						new("⏭️"),
+						new("‎ ") {
+							IconCustomEmojiId = "5256247952564825322"
+						},
+						new("‎ ") {
+							IconCustomEmojiId = "5348125953090403204" // "5359543311897998264"
+						},
+						new("‎ ") {
+							IconCustomEmojiId = "5255835489675519149"
+						},
 					]);
-				keyboard.AddNewRow("Обрати девайс");
+				keyboard.AddNewRow([new("Обрати девайс") {
+					Style = KeyboardButtonStyle.Success
+				}]);
 			}
 
-			keyboard.AddNewRow("ℹ️ Допомога");
+			keyboard.AddNewRow([new("Допомога")
+			{
+				Style = KeyboardButtonStyle.Primary,
+				IconCustomEmojiId = "5422439311196834318"
+			}]);
 
 			if (isAdmin)
 			{
@@ -80,11 +92,16 @@ namespace SpotifyApiBot.Bot.Telegram.Helpers
 		public static InlineKeyboardMarkup GetQueueKeyboard()
 		{
 			var keyboard = new InlineKeyboardMarkup();
+			var previousButton = InlineKeyboardButton.WithCallbackData("‎‎ ", "previous_queue");
+			var nextButton = InlineKeyboardButton.WithCallbackData("‎ ", "next_queue");
+
+			previousButton.IconCustomEmojiId = "5256247952564825322";
+			nextButton.IconCustomEmojiId = "5255835489675519149";
 
 			keyboard.AddNewRow(
 					[
-						InlineKeyboardButton.WithCallbackData("<<", "previous_queue"),
-						InlineKeyboardButton.WithCallbackData(">>", "next_queue"),
+						previousButton,
+						nextButton
 					]);
 
 			if (TelegramBot.IsAdminControl)

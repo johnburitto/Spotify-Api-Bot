@@ -1,0 +1,43 @@
+﻿@model bool
+
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+<link href="~/styles/site.css" rel="stylesheet" />
+
+<div hidden />
+
+<script>
+	var isAdmin = @Model.ToString().ToLower();
+	var titleMessage = isAdmin ? 'Auth Successful!' : 'Not allowed!';
+	var textMessage = isAdmin ? 'You have successfully logged in Spotify and can use its Api' : 'You can\'t auth because you are not admin';
+	var iconType = isAdmin ? 'success' : 'error';
+	var iconColor = isAdmin ? '#1DB954' : '#E22134';
+
+	Swal.fire({
+		title: titleMessage,
+		text: textMessage,
+		icon: iconType,
+		confirmButtonText: 'Close',
+		background: '#121212',
+		color: '#FFFFFF',
+		iconColor: iconColor,
+		confirmButtonColor: '#1DB954',
+		backdrop: false,
+		customClass: {
+			popup: 'no-shadow-popup'
+		},
+		showClass: {
+			popup: 'animate__animated animate__fadeInDown'
+		},
+		hideClass: {
+			popup: 'animate__animated animate__fadeOutUp'
+		}
+	}).then((result) => {
+	if (result.isConfirmed) {
+		
+		Telegram.WebApp.close();
+	}
+});;
+</script>

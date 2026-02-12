@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SpotifyApiBot.DAL\SpotifyApiBot.DAL.csproj" />
+    <ProjectReference Include="..\SpotifyApiBot.SpotifyClient\SpotifyApiBot.SpotifyClient.csproj" />
+    <ProjectReference Include="..\SpotifyApiBot.DAL\SpotifyApiBot.DAL.csproj" />
+    <ProjectReference Include="..\SpotifyApiBot.SpotifyClient\SpotifyApiBot.SpotifyClient.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,9 @@
+﻿<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+<script>
+	
+	var unsafe = Telegram.WebApp.initDataUnsafe;
+	var userIdUnsafe = unsafe?.user?.id;
+
+	window.location.href = `/api/auth?userId=${userIdUnsafe ?? 0}`;
+</script>

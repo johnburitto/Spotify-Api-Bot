@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>5fd4f7bc-922f-4b87-858a-0da11db6e4e0</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SpotifyApiBot.SpotifyClient\SpotifyApiBot.SpotifyClient.csproj" />
+    <ProjectReference Include="..\SpotifyApiBot.Utils\SpotifyApiBot.Utils.csproj" />
+    <ProjectReference Include="..\SpotifyApiBot.DAL\SpotifyApiBot.DAL.csproj" />
+    <ProjectReference Include="..\SpotifyApiBot.Utils\SpotifyApiBot.Utils.csproj" />
+  </ItemGroup>
+
+</Project>

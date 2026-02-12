@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpotifyApiBot.BLL", "SpotifyApiBot.BLL\SpotifyApiBot.BLL.csproj", "{F48744D0-FA41-F612-B796-CD182B46C26E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpotifyApiBot.Bot", "SpotifyApiBot.Bot\SpotifyApiBot.Bot.csproj", "{C5EDD793-1FCD-6A23-99C3-EC64D90DCE01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpotifyApiBot.DAL", "SpotifyApiBot.DAL\SpotifyApiBot.DAL.csproj", "{F28465C3-E149-91CA-E325-F60F1AA7C010}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpotifyApiBot.Entities", "SpotifyApiBot.Entities\SpotifyApiBot.Entities.csproj", "{72E48B52-1F46-9FFF-C0D5-39E62C5EA823}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpotifyApiBot.SpotifyClient", "SpotifyApiBot.SpotifyClient\SpotifyApiBot.SpotifyClient.csproj", "{23ABF5A1-FDB8-B818-791F-6217E07313EA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpotifyApiBot.Utils", "SpotifyApiBot.Utils\SpotifyApiBot.Utils.csproj", "{A8D4A1F0-DD3A-74B6-6500-BFC83E5001B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpotifyApiBot.Webhook", "SpotifyApiBot.Webhook\SpotifyApiBot.Webhook.csproj", "{3E7160EC-B061-7308-AEB8-91105F6700D4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F48744D0-FA41-F612-B796-CD182B46C26E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F48744D0-FA41-F612-B796-CD182B46C26E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F48744D0-FA41-F612-B796-CD182B46C26E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F48744D0-FA41-F612-B796-CD182B46C26E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5EDD793-1FCD-6A23-99C3-EC64D90DCE01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5EDD793-1FCD-6A23-99C3-EC64D90DCE01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5EDD793-1FCD-6A23-99C3-EC64D90DCE01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5EDD793-1FCD-6A23-99C3-EC64D90DCE01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F28465C3-E149-91CA-E325-F60F1AA7C010}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F28465C3-E149-91CA-E325-F60F1AA7C010}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F28465C3-E149-91CA-E325-F60F1AA7C010}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F28465C3-E149-91CA-E325-F60F1AA7C010}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72E48B52-1F46-9FFF-C0D5-39E62C5EA823}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72E48B52-1F46-9FFF-C0D5-39E62C5EA823}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72E48B52-1F46-9FFF-C0D5-39E62C5EA823}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72E48B52-1F46-9FFF-C0D5-39E62C5EA823}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23ABF5A1-FDB8-B818-791F-6217E07313EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23ABF5A1-FDB8-B818-791F-6217E07313EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23ABF5A1-FDB8-B818-791F-6217E07313EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23ABF5A1-FDB8-B818-791F-6217E07313EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8D4A1F0-DD3A-74B6-6500-BFC83E5001B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8D4A1F0-DD3A-74B6-6500-BFC83E5001B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8D4A1F0-DD3A-74B6-6500-BFC83E5001B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8D4A1F0-DD3A-74B6-6500-BFC83E5001B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E7160EC-B061-7308-AEB8-91105F6700D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E7160EC-B061-7308-AEB8-91105F6700D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E7160EC-B061-7308-AEB8-91105F6700D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E7160EC-B061-7308-AEB8-91105F6700D4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {30C7083E-5D61-4ADE-A078-E356D3469DDE}
+	EndGlobalSection
+EndGlobal
